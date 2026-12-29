@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mikal Morello: projects</title>
+<title>Repo Viewer</title>
 <meta name="description" content="An archive of web projects by Mikal Morello.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
@@ -35,9 +35,18 @@ footer{padding-block:40px 56px}
 footer a{color:inherit;font-weight:600}
 @media(max-width:760px){.band,.band:nth-child(even){grid-template-columns:minmax(0,1fr)}.band:nth-child(even) .pic{order:0}}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap"><style>
+body,.line{font-family:"Schibsted Grotesk",system-ui,sans-serif;font-weight:400}
+h1,h2{font-family:Oswald,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(30px,3.6vw,46px);line-height:1.15}
+.links a{font-weight:600}
+header{padding-block:28px 24px;display:flex;align-items:center;gap:18px}
+header img{width:132px;height:auto;display:block}
+h1{font-size:20px;font-weight:300;letter-spacing:.18em;border-left:1px solid currentColor;padding-left:18px;line-height:1.6}
+</style><style>@media(max-width:600px){header{gap:12px}header img{width:96px}h1{font-size:16px;padding-left:12px}}</style>
 </head>
 <body>
-<header><h1>Mikal's projects</h1></header>
+<header><a href="https://mikalmorello.com/"><img src="logo.svg" alt="Mikal Morello"></a><h1>Repo Viewer</h1></header>
 <main id="live"></main>
 <footer><a href="https://github.com/mikalmorello">More on GitHub</a></footer>
 <script src="projects.js"></script>

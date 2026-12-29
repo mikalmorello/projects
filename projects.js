@@ -3,18 +3,27 @@
 // ground and ink are the band's background and text colors.
 const PROJECTS = [
   {
+    "name": "mikalmorello.com",
+    "line": "Personal portfolio site.",
+    "site": "https://mikalmorello.com/",
+    "repo": "https://github.com/mikalmorello/mikalmorello.com",
+    "shot": "shots/mikalmorello.jpg",
+    "ground": "#ece8e1",
+    "ink": "#1c1719"
+  },
+  {
     "name": "Stereotype",
-    "line": "Find new music through people. Pick someone by their look, then hear the playlist that represents them.",
-    "note": "Beta.",
+    "line": "Music discovery through playlists tied to people.",
     "site": "https://mikalmorello.github.io/stereotype/",
     "repo": "https://github.com/mikalmorello/stereotype",
     "shot": "shots/stereotype.webp",
     "ground": "#e2b154",
-    "ink": "#1d1407"
+    "ink": "#1d1407",
+    "note": "Beta"
   },
   {
     "name": "Cape Explorer",
-    "line": "A map of places to go on Cape Cod and things to do there, with list, photo and itinerary views and a filter by town.",
+    "line": "Map of places and itineraries on Cape Cod.",
     "site": "https://mikalmorello.github.io/cape-explorer/",
     "repo": "https://github.com/mikalmorello/cape-explorer",
     "shot": "shots/cape-explorer.webp",
@@ -23,7 +32,7 @@ const PROJECTS = [
   },
   {
     "name": "Magical Minis",
-    "line": "A shop site for tiny things: little winter hats, a mini easel, rainbow mini books.",
+    "line": "Online shop for miniature goods.",
     "site": "https://magicalminishop.com/",
     "repo": "https://github.com/mikalmorello/magicalminis",
     "shot": "shots/magicalminis.webp",
@@ -32,7 +41,7 @@ const PROJECTS = [
   },
   {
     "name": "Ebb Tide",
-    "line": "Search for a place and see its next high or low tide, using NOAA tide predictions.",
+    "line": "Tide times from NOAA predictions.",
     "site": "https://ebbtide.app/",
     "repo": "https://github.com/mikalmorello/ebb-tide",
     "shot": "shots/ebb-tide.webp",
@@ -41,17 +50,17 @@ const PROJECTS = [
   },
   {
     "name": "Stockpile",
-    "line": "Group stocks into stockpiles, see how each group did over the day and the week, and browse other people's picks.",
-    "note": "A concept with sample data. Any username and password works.",
+    "line": "Tracks the performance of grouped stocks.",
     "site": "https://mikalmorello.github.io/stockpile/",
     "repo": "https://github.com/mikalmorello/stockpile",
     "shot": "shots/stockpile.webp",
     "ground": "#faae98",
-    "ink": "#34120a"
+    "ink": "#34120a",
+    "note": "Sample data. Any username and password works."
   },
   {
     "name": "Squiiids",
-    "line": "Paste a YouTube, Vimeo or SoundCloud link and get its ID.",
+    "line": "Finds the ID of a YouTube, Vimeo or SoundCloud link.",
     "site": "https://mikalmorello.github.io/squiiids/",
     "repo": "https://github.com/mikalmorello/squiiids",
     "shot": "shots/squiiids.jpg",
@@ -60,37 +69,37 @@ const PROJECTS = [
   },
   {
     "name": "Accessible Media Analytics",
-    "line": "Shows which videos and audio have captions or transcripts, and what is left to do.",
-    "note": "A concept with sample data.",
+    "line": "Caption and transcript coverage across media channels.",
     "site": "https://mikalmorello.github.io/media-captioning-demo/",
     "repo": "https://github.com/mikalmorello/media-captioning-demo",
     "shot": "shots/media-captioning-demo.jpg",
     "ground": "#cfe3e8",
-    "ink": "#0d2b33"
+    "ink": "#0d2b33",
+    "note": "Sample data"
   },
   {
     "name": "Recipes",
-    "line": "Recipe search, first built at General Assembly.",
-    "note": "Sample recipes.",
+    "line": "Recipe search.",
     "site": "https://mikalmorello.github.io/GeneralAssem-Edama-Feeds/",
     "repo": "https://github.com/mikalmorello/GeneralAssem-Edama-Feeds",
     "shot": "shots/recipes.jpg",
     "ground": "#f2c879",
-    "ink": "#2b1a04"
+    "ink": "#2b1a04",
+    "note": "Sample data"
   },
   {
     "name": "Harvard Accessibility Liaisons",
-    "line": "Manage accessibility liaisons and the areas they cover.",
-    "note": "A concept from a class project.",
+    "line": "Directory of accessibility liaisons and their areas.",
     "site": "https://mikalmorello.github.io/harvard-accessibility-liaisons/",
     "repo": "https://github.com/mikalmorello/harvard-accessibility-liaisons",
     "shot": "shots/harvard-accessibility-liaisons.jpg",
     "ground": "#7d1428",
-    "ink": "#ffffff"
+    "ink": "#ffffff",
+    "note": "Class project, sample data"
   },
   {
     "name": "Buoy",
-    "line": "A DigitalOcean help guide for Node projects.",
+    "line": "DigitalOcean guide for Node projects.",
     "site": "https://mikalmorello.github.io/buoy/",
     "repo": "https://github.com/mikalmorello/buoy",
     "shot": "shots/buoy.jpg",
@@ -99,42 +108,42 @@ const PROJECTS = [
   },
   {
     "name": "Accessibility Analytics",
-    "line": "Tracks how people use accessibility features on a page.",
-    "note": "Built with Ramiro Oliva.",
+    "line": "Tracks use of accessibility features on a page.",
     "site": "https://mikalmorello.github.io/accessibility-analytics/",
     "repo": "https://github.com/mikalmorello/accessibility-analytics",
     "shot": "shots/accessibility-analytics.jpg",
     "ground": "#3f8f7c",
-    "ink": "#ffffff"
+    "ink": "#ffffff",
+    "note": "Built with Ramiro Oliva"
   },
   {
     "name": "Tufts Interactive Design",
-    "line": "A search page for university web projects.",
-    "note": "A concept from a class project.",
+    "line": "Search for university web projects.",
     "site": "https://mikalmorello.github.io/tufts-interactive-design/",
     "repo": "https://github.com/mikalmorello/tufts-interactive-design",
     "shot": "shots/tufts-interactive-design.jpg",
     "ground": "#dfe8ee",
-    "ink": "#14222c"
+    "ink": "#14222c",
+    "note": "Class project, sample data"
   },
   {
     "name": "Sheldon Farm Baskets",
-    "line": "A copy of a hand-made basket business site.",
-    "note": "A concept. Nothing can be bought.",
+    "line": "Site for a handmade basket business.",
     "site": "https://mikalmorello.github.io/sheldon-farm/",
     "repo": "https://github.com/mikalmorello/sheldon-farm",
     "shot": "shots/sheldon-farm.jpg",
     "ground": "#6b4a37",
-    "ink": "#ffffff"
+    "ink": "#ffffff",
+    "note": "Ordering is off"
   },
   {
     "name": "2016 portfolio",
-    "line": "An earlier design of my portfolio.",
-    "note": "An idea from 2016.",
+    "line": "Earlier portfolio design.",
     "site": "https://mikalmorello.github.io/mikalmorello.com-2016-/",
     "repo": "https://github.com/mikalmorello/mikalmorello.com-2016-",
     "shot": "shots/portfolio-2016.jpg",
     "ground": "#2c2a2e",
-    "ink": "#f4eeee"
+    "ink": "#f4eeee",
+    "note": "Placeholder content"
   }
 ];
