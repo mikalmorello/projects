@@ -139,8 +139,8 @@ const PROJECTS = [
   {
     "name": "2016 portfolio",
     "line": "Earlier portfolio design.",
-    "site": "https://mikalmorello.github.io/mikalmorello.com-2016-/",
-    "repo": "https://github.com/mikalmorello/mikalmorello.com-2016-",
+    "site": "https://mikalmorello.github.io/portfolio-2016/",
+    "repo": "https://github.com/mikalmorello/portfolio-2016",
     "shot": "shots/portfolio-2016.jpg",
     "ground": "#2c2a2e",
     "ink": "#f4eeee",
