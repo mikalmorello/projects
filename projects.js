@@ -145,5 +145,32 @@ const PROJECTS = [
     "ground": "#2c2a2e",
     "ink": "#f4eeee",
     "note": "Placeholder content"
+  },
+  {
+    "name": "MicaGrafica",
+    "line": "2009 digital résumé with Flash.",
+    "site": "https://mikalmorello.github.io/micagrafica-2009/",
+    "repo": "https://github.com/mikalmorello/micagrafica-2009",
+    "shot": "shots/micagrafica-2009.jpg",
+    "ground": "#a8742f",
+    "ink": "#ffffff"
+  },
+  {
+    "name": "MeusDesign",
+    "line": "Flash site for art and design work.",
+    "site": "https://mikalmorello.github.io/meusdesign/",
+    "repo": "https://github.com/mikalmorello/meusdesign",
+    "shot": "shots/meusdesign.jpg",
+    "ground": "#b2ad97",
+    "ink": "#1f1d16"
+  },
+  {
+    "name": "Joe Ledoux Magic",
+    "line": "Website for a Boston magician.",
+    "site": "https://mikalmorello.github.io/joe-ledoux-magic/",
+    "repo": "https://github.com/mikalmorello/joe-ledoux-magic",
+    "shot": "shots/joe-ledoux-magic.jpg",
+    "ground": "#3d0f4e",
+    "ink": "#f4e3b2"
   }
 ];
