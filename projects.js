@@ -172,5 +172,24 @@ const PROJECTS = [
     "shot": "shots/joe-ledoux-magic.jpg",
     "ground": "#3d0f4e",
     "ink": "#f4e3b2"
+  },
+  {
+    "name": "MicaGrafica Scroll",
+    "line": "Single-page portfolio from 2009.",
+    "site": "https://mikalmorello.github.io/micagrafica-scroll/",
+    "repo": "https://github.com/mikalmorello/micagrafica-scroll",
+    "shot": "shots/micagrafica-scroll.jpg",
+    "ground": "#9c451c",
+    "ink": "#ffffff",
+    "note": "Placeholder content"
+  },
+  {
+    "name": "unstruct1",
+    "line": "Flash portfolio for freelance design.",
+    "site": "https://mikalmorello.github.io/unstruct1/",
+    "repo": "https://github.com/mikalmorello/unstruct1",
+    "shot": "shots/unstruct1.jpg",
+    "ground": "#f2b800",
+    "ink": "#1f1a05"
   }
 ];
