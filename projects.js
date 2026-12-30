@@ -191,5 +191,14 @@ const PROJECTS = [
     "shot": "shots/unstruct1.jpg",
     "ground": "#f2b800",
     "ink": "#1f1a05"
+  },
+  {
+    "name": "MicaGrafica 2010",
+    "line": "Freelance design portfolio from 2010.",
+    "site": "https://mikalmorello.github.io/micagrafica-2010/",
+    "repo": "https://github.com/mikalmorello/micagrafica-2010",
+    "shot": "shots/micagrafica-2010.jpg",
+    "ground": "#2b2b2b",
+    "ink": "#ffffff"
   }
 ];
