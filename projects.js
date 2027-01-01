@@ -55,8 +55,7 @@ const PROJECTS = [
     "repo": "https://github.com/mikalmorello/stockpile",
     "shot": "shots/stockpile.webp",
     "ground": "#faae98",
-    "ink": "#34120a",
-    "note": "Sample data. Any username and password works."
+    "ink": "#34120a"
   },
   {
     "name": "Squiiids",
@@ -74,8 +73,7 @@ const PROJECTS = [
     "repo": "https://github.com/mikalmorello/media-captioning-demo",
     "shot": "shots/media-captioning-demo.jpg",
     "ground": "#cfe3e8",
-    "ink": "#0d2b33",
-    "note": "Sample data"
+    "ink": "#0d2b33"
   },
   {
     "name": "Recipes",
@@ -84,8 +82,7 @@ const PROJECTS = [
     "repo": "https://github.com/mikalmorello/GeneralAssem-Edama-Feeds",
     "shot": "shots/recipes.jpg",
     "ground": "#f2c879",
-    "ink": "#2b1a04",
-    "note": "Sample data"
+    "ink": "#2b1a04"
   },
   {
     "name": "Harvard Accessibility Liaisons",
@@ -95,7 +92,7 @@ const PROJECTS = [
     "shot": "shots/harvard-accessibility-liaisons.jpg",
     "ground": "#7d1428",
     "ink": "#ffffff",
-    "note": "Class project, sample data"
+    "note": "Class project"
   },
   {
     "name": "Buoy",
@@ -124,7 +121,7 @@ const PROJECTS = [
     "shot": "shots/tufts-interactive-design.jpg",
     "ground": "#dfe8ee",
     "ink": "#14222c",
-    "note": "Class project, sample data"
+    "note": "Class project"
   },
   {
     "name": "Sheldon Farm Baskets",
@@ -133,8 +130,7 @@ const PROJECTS = [
     "repo": "https://github.com/mikalmorello/sheldon-farm",
     "shot": "shots/sheldon-farm.jpg",
     "ground": "#6b4a37",
-    "ink": "#ffffff",
-    "note": "Ordering is off"
+    "ink": "#ffffff"
   },
   {
     "name": "2016 portfolio",
@@ -143,8 +139,7 @@ const PROJECTS = [
     "repo": "https://github.com/mikalmorello/portfolio-2016",
     "shot": "shots/portfolio-2016.jpg",
     "ground": "#2c2a2e",
-    "ink": "#f4eeee",
-    "note": "Placeholder content"
+    "ink": "#f4eeee"
   },
   {
     "name": "MicaGrafica",
@@ -180,8 +175,7 @@ const PROJECTS = [
     "repo": "https://github.com/mikalmorello/micagrafica-scroll",
     "shot": "shots/micagrafica-scroll.jpg",
     "ground": "#9c451c",
-    "ink": "#ffffff",
-    "note": "Placeholder content"
+    "ink": "#ffffff"
   },
   {
     "name": "unstruct1",
